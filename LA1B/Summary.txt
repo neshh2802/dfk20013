@@ -1,0 +1,22 @@
+LA1B NOTES — My development environment
+Name / class: Neshakar A/L Murali DIT2C
+
+1. Software and its purpose
+VS Code                 : to write the code
+Live Server (extension) : to run the code live
+Browser + DevTools      : to test the code
+XAMPP (Apache)          : to run PHP locally
+Bootstrap CSS + JS      : to create responsive and interactive web pages
+Bootstrap Icons         : to add icons in the page
+
+2. Live Server vs Apache (XAMPP)
+Live Server address     : http://127.0.0.1:5500/index.html
+Apache address          : http://localhost/dfk20013/LA1B/
+masa.php on Apache      : works correctly
+masa.php on Live Server : does not work
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked : unstyled, with basic HTML
+Local css/bootstrap.min.css, my page looked   : styled properly
+One good point of a CDN                       : easy to use
+One good point of a local copy                : works offline
