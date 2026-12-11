@@ -1,0 +1,24 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class: Neshakar Murali DIT2C
+
+Part     | What changed with Bootstrap                                              | Classes that did it
+Buttons  | Styled with rounded corners, padding, and clear hover/focus states         | btn, btn-primary (and btn-)
+Card     | Got a bordered container, padding, and structured header/body layout       | card, card-body, card-header
+Table    | Gained clean spacing, borders, and readable row/cell alignment           | table, table-striped / table-bordered
+Grid     | Arranged items into responsive rows and columns instead of stacking plain  | container, row, col-
+Navbar   | Turned into a styled navigation bar with aligned links/brand and toggle   | navbar, navbar-expand-, nav-link
+Alert    | Styled as a noticeable callout box with soft background and border       | alert, alert-
+Modal    | Styled as an overlay dialog box with backdrop and header/body/footer     | modal, modal-dialog, modal-content
+
+At phone width (375 px):
+- Plain blocks     : Stack vertically with raw browser styling and minimal spacing
+- Bootstrap blocks : Columns stack cleanly and spacing/containers adapt to narrow screens
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+- Modal (and any collapsible navbar toggle / interactive dropdowns if used)
+
+Which classes made the biggest difference, and why?
+- The grid classes (container, row, col-*) and component base classes (btn, card, navbar, alert, modal) made the biggest difference because they handle responsive layout and consistent UI styling automatically with minimal custom CSS.
+
+One situation where Bootstrap might not be the best choice:
+- A heavily custom, minimal, or editorial design where overriding default Bootstrap styles takes more effort than writing lightweight custom CSS from scratch.
